@@ -1,5 +1,7 @@
 Welcome to the text_mining_with_Python wiki!
 
+## Work in progress, please excuse the disjointed writing....
+
 __The wiki is for useful information and links to resources.__
 
 
